@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("APP CHO VAY ONLINE KHÁCH HÀNG CÁ NHÂN_Đề Tài 3_Nguyễn Trần Trọng")
+st.title("APP CHO VAY ONLINE KHÁCH HÀNG CÁ NHÂN_Đề Tài 5_Nguyễn Trần Trọng")
 
 # Nhập dữ liệu
 STV = st.number_input("Nhập số tiền muốn vay (triệu đồng)", min_value=0.0)
